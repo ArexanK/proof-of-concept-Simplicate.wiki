@@ -11,3 +11,4 @@ Welcome to the proof-of-concept-Simplicate wiki!
 [Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Bouwen-🛠)
 
 
+[Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Integreren-📌)
