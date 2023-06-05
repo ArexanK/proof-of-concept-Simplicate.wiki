@@ -6,3 +6,8 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 
 [Ontwerpen 🎨](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Ontwerpen-🎨)
+
+
+[Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Bouwen-🛠)
+
+
