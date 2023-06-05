@@ -16,3 +16,6 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 
 [Testen 👥](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Testen-👥)
+
+
+[Code& design review en Feedback ✅](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/code-&design-review---Feedback-✅)
