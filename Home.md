@@ -2,20 +2,20 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 
 
-[Aanlyseren🔎](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Analyseren)
+[1. Aanlyseren🔎](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Analyseren)
 
 
-[Ontwerpen 🎨](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Ontwerpen-🎨)
+[2. Ontwerpen 🎨](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Ontwerpen-🎨)
 
 
-[Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Bouwen-🛠)
+[3. Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Bouwen-🛠)
 
 
-[Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Integreren-📌)\
+[4. Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Integreren-📌)\
 
 
 
-[Testen 👥](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Testen-👥)
+[5. Testen 👥](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Testen-👥)
 
 
-[Code& design review en Feedback ✅](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/code-&design-review---Feedback-✅)
+[6. Code& design review en Feedback ✅](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/code-&design-review---Feedback-✅)
