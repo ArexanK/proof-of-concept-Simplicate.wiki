@@ -15,6 +15,7 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 
 [6. Code& design review en Feedback ✅](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/6.-code-&design-review---Feedback-✅)
-[7. Daily Log]
+
+[7. Daily Log](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/7.-Daily-log-📝)
 
 [8. Debriefing Simplicate ]
