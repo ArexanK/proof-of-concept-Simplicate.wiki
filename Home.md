@@ -8,11 +8,10 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 [3. Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/3.-Bouwen-🛠)
 
-[4. Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Integreren-📌)\
+[4. Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/4.-Integreren-📌)
 
 
-
-[5. Testen 👥](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Testen-👥)
+[5. Testen 👥]
 
 
 
