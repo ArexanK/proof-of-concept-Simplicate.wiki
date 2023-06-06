@@ -11,13 +11,12 @@ Welcome to the proof-of-concept-Simplicate wiki!
 [4. Integreren 📌](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/4.-Integreren-📌)
 
 
-[5. Testen 👥]
+[5. Testen 👥](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/5.-Testen-👥)
 
 
+[6. Code& design review en Feedback ✅]
 
-[6. Code& design review en Feedback ✅](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/code-&design-review---Feedback-✅)
 
+[7. Daily Log]
 
-[7. Daily Log](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Daily-log-📝/_edit)
-
-[8. Debriefing Simplicate ](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Debriefing-Simplicate)
+[8. Debriefing Simplicate ]
