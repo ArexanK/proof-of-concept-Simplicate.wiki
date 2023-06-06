@@ -4,8 +4,7 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 [1. Aanlyseren🔎](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/1.-Analyseren-🔎)
 
-[2. Ontwerpen 🎨](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Ontwerpen-🎨)
-
+[2. Ontwerpen 🎨](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/2.-Ontwerpen-🎨)
 
 [3. Bouwen 🛠](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/Bouwen-🛠)
 
