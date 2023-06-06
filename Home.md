@@ -18,4 +18,4 @@ Welcome to the proof-of-concept-Simplicate wiki!
 
 [7. Daily Log](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/7.-Daily-log-📝)
 
-[8. Debriefing Simplicate ]
+[8. Debriefing Simplicate](https://github.com/ArexanK/proof-of-concept-Simplicate/wiki/8.-Debriefing-Simplicate)
